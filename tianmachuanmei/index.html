@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天麻传媒影业视频_影视制作与短视频内容出品_天麻传媒影业视频团队</title>
+<meta name="description" content="天麻传媒影业视频专注影视内容制作与短视频出品，提供品牌片、剧情短片、纪录片、宣传片拍摄与后期制作服务，以专业影像讲述真实故事。">
+<meta name="keywords" content="天麻传媒影业视频,影视制作,短视频出品,品牌宣传片,纪录片拍摄">
+<meta name="author" content="天麻传媒影业视频">
+<meta name="theme-color" content="#1f3b57">
+<link rel="canonical" href="https://www.tianma-media.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "天麻传媒影业视频",
+  "alternateName": "天麻传媒影业",
+  "url": "https://www.tianma-media.example/",
+  "description": "天麻传媒影业视频是一家专注影视内容制作与短视频出品的影像机构，业务涵盖品牌宣传片、剧情短片、纪录片、活动影像与后期制作。",
+  "foundingDate": "2014-05-20",
+  "slogan": "用影像讲好每一个真实故事",
+  "areaServed": "全国",
+  "knowsAbout": ["影视制作", "短视频出品", "品牌宣传片", "纪录片拍摄", "后期制作"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-800-2026",
+    "contactType": "商务合作",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f3b57;
+    --brand-2:#2e6f8e;
+    --accent:#e0783c;
+    --accent-soft:#f6c9a8;
+    --ink:#1b2430;
+    --ink-2:#41505f;
+    --line:#d8e0e6;
+    --bg:#f4f7f9;
+    --card:#ffffff;
+    --ok:#2f8f6b;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(24,48,70,.10);
+    --shadow-sm:0 4px 14px rgba(24,48,70,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover{color:var(--accent)}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+  h1,h2,h3,h4{line-height:1.3;color:var(--brand);margin:0 0 .6em}
+  h1{font-size:clamp(1.6rem,4.4vw,2.7rem);letter-spacing:.5px}
+  h2{font-size:clamp(1.3rem,2.8vw,1.85rem)}
+  h3{font-size:clamp(1.08rem,2vw,1.25rem)}
+  p{margin:0 0 1em;color:var(--ink-2)}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  .section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+  .section-head{max-width:760px;margin-bottom:2rem}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:.6rem;
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;padding:.72rem 1.35rem;border-radius:999px;
+    font-size:.95rem;font-weight:600;transition:background .25s,transform .25s,box-shadow .25s;
+    font-family:inherit;
+  }
+  .btn:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow-sm);color:#fff}
+  .btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+  .btn.ghost:hover{background:var(--brand);color:#fff}
+  .btn.accent{background:var(--accent)}
+  .btn.accent:hover{background:#c9662b}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.4px}
+  .logo:hover{color:var(--brand)}
+  .logo .mark{
+    width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;
+  }
+  nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav.main a{
+    display:block;padding:.5rem .72rem;border-radius:8px;font-size:.94rem;font-weight:600;
+    color:var(--ink-2);transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a.active{background:#eaf1f6;color:var(--brand)}
+  .nav-tools{display:flex;align-items:center;gap:.5rem}
+  .icon-btn{
+    background:#eef3f7;border:0;border-radius:9px;width:38px;height:38px;cursor:pointer;
+    display:grid;place-items:center;font-size:1rem;color:var(--brand);transition:background .2s,transform .2s;
+  }
+  .icon-btn:hover{background:#e0eaf2;transform:translateY(-1px)}
+  .menu-toggle{display:none}
+  @media(max-width:860px){
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow-sm);display:none;padding:.6rem 4vw 1rem;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.15rem}
+    nav.main a{padding:.7rem .6rem;font-size:1rem}
+    .menu-toggle{display:grid}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(150deg,#16304a 0%,#245a77 55%,#3d7f95 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(circle at 82% 18%,rgba(224,120,60,.35),transparent 46%);
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0}
+  .hero h1{color:#fff;margin-bottom:.7rem}
+  .hero h1 span{color:var(--accent-soft)}
+  .hero p.lead{color:#d9e6ee;font-size:clamp(1rem,1.6vw,1.1rem);max-width:46ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+  .hero-stats div span{font-size:.85rem;color:#b9cfdc}
+  .hero-media{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+  .hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .hero-media .tag{
+    position:absolute;left:14px;bottom:14px;background:rgba(16,34,50,.78);
+    color:#fff;font-size:.8rem;padding:.35rem .8rem;border-radius:999px;backdrop-filter:blur(4px);
+  }
+  @media(max-width:860px){
+    .hero-inner{grid-template-columns:1fr;padding:2.2rem 0 2.6rem}
+    .hero-media{order:-1}
+    .hero-media img{aspect-ratio:16/10}
+  }
+
+  /* ---------- generic grids ---------- */
+  .grid{display:grid;gap:1.3rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:1024px){.g3{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:640px){.g3,.g2{grid-template-columns:1fr}}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;transition:transform .28s,box-shadow .28s,border-color .28s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d3de}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .card-body{padding:1.15rem 1.25rem 1.35rem;flex:1;display:flex;flex-direction:column}
+  .card-body h3{margin-bottom:.4rem}
+  .card-body p{font-size:.94rem;margin-bottom:.9rem}
+  .meta{font-size:.8rem;color:#6b7d8c;display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:.6rem}
+  .meta .pill{background:#eef4f8;color:var(--brand-2);padding:.12rem .6rem;border-radius:999px;font-weight:600}
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+  @media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:1.8rem}}
+  .about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+  .facts{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+  .facts li{display:flex;gap:.65rem;font-size:.95rem;color:var(--ink-2)}
+  .facts li::before{content:"◆";color:var(--accent);font-size:.72rem;line-height:1.9}
+
+  /* ---------- filter bar ---------- */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.6rem}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.42rem 1rem;font-size:.9rem;cursor:pointer;font-family:inherit;font-weight:600;
+    transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-box{position:relative;margin-left:auto;min-width:220px;flex:1 1 220px;max-width:300px}
+  .search-box input{
+    width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;border:1.5px solid var(--line);
+    font-size:.9rem;font-family:inherit;background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{border-color:var(--brand-2)}
+  .search-box::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:#8fa1ae;font-size:1.1rem}
+  .empty-tip{display:none;text-align:center;color:#7b8b98;padding:2.2rem 0;font-size:.95rem}
+  .empty-tip.show{display:block}
+
+  /* ---------- services ---------- */
+  .service{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;transition:transform .25s,box-shadow .25s}
+  .service:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+  .service .num{font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.15em}
+  .service h3{margin:.3rem 0 .5rem}
+  .service p{font-size:.93rem;margin-bottom:0}
+
+  /* ---------- timeline / news ---------- */
+  .news-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+    display:flex;gap:1.2rem;align-items:flex-start;transition:border-color .25s,box-shadow .25s;
+  }
+  .news-item:hover{border-color:#c3d3de;box-shadow:var(--shadow-sm)}
+  .news-date{
+    flex:0 0 74px;text-align:center;background:#eef4f8;border-radius:10px;padding:.5rem .2rem;color:var(--brand);
+  }
+  .news-date strong{display:block;font-size:1.35rem;line-height:1.1}
+  .news-date span{font-size:.75rem;color:#6b7d8c}
+  .news-item h3{font-size:1.05rem;margin-bottom:.3rem}
+  .news-item p{font-size:.92rem;margin-bottom:0}
+  @media(max-width:520px){
+    .news-item{flex-direction:column;gap:.7rem}
+    .news-date{flex:0 0 auto;display:flex;gap:.4rem;align-items:baseline;padding:.35rem .8rem}
+    .news-date strong{font-size:1.1rem}
+  }
+
+  /* ---------- quote / voices ---------- */
+  .voice{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;
+    display:flex;flex-direction:column;
+  }
+  .voice q{quotes:"“" "”";color:var(--ink);font-size:.98rem}
+  .voice .who{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:1rem}
+  .voice .who img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+  .voice .who b{display:block;font-size:.92rem;color:var(--brand)}
+  .voice .who small{color:#7b8b98;font-size:.8rem}
+
+  /* ---------- faq ---------- */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+    padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover{background:#f4f8fb}
+  .faq-q .arr{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+  .faq-item.open .faq-q .arr{transform:rotate(180deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+  .faq-item.open .faq-a{max-height:340px;padding:0 1.2rem 1.1rem}
+  .faq-a p{font-size:.94rem;margin:0}
+
+  /* ---------- cta ---------- */
+  .cta{
+    background:linear-gradient(120deg,#1f3b57,#2e6f8e);color:#fff;border-radius:20px;
+    padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  }
+  .cta h2{color:#fff;margin-bottom:.5rem}
+  .cta p{color:#d3e3ec;margin-bottom:1rem}
+  .cta .btn.accent{justify-self:start}
+  @media(max-width:760px){.cta{grid-template-columns:1fr}}
+
+  /* ---------- footer ---------- */
+  footer.site{background:#132a3e;color:#b9cbd8;padding:3rem 0 1.5rem;margin-top:2rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+  @media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+  footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+  footer.site ul{list-style:none;margin:0;padding:0}
+  footer.site li{margin-bottom:.5rem;font-size:.9rem}
+  footer.site a{color:#b9cbd8}
+  footer.site a:hover{color:var(--accent-soft)}
+  .foot-brand .logo{color:#fff;margin-bottom:.8rem}
+  .foot-brand p{color:#93a9b9;font-size:.9rem;max-width:34ch}
+  .copy{border-top:1px solid #26425a;margin-top:2.2rem;padding-top:1.2rem;font-size:.82rem;color:#8199aa;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  /* ---------- toast & top ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);background:#132a3e;color:#fff;
+    padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;
+    transition:.3s;z-index:200;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;opacity:0;pointer-events:none;
+    transition:.3s;z-index:150;box-shadow:var(--shadow-sm);
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--accent)}
+  .like-btn,.fav-btn{
+    display:inline-flex;align-items:center;gap:.4rem;border:1.5px solid var(--line);background:#fff;
+    border-radius:999px;padding:.4rem .95rem;font-size:.86rem;cursor:pointer;font-family:inherit;
+    color:var(--ink-2);font-weight:600;transition:all .2s;
+  }
+  .like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .like-btn.on{background:#fdeee5;border-color:var(--accent);color:#c05a20}
+  .fav-btn.on{background:#e9f4ee;border-color:var(--ok);color:var(--ok)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="天麻传媒影业视频首页">
+      <span class="mark">天麻</span>
+      <span>天麻传媒影业视频</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#services">制作服务</a></li>
+        <li><a href="#news">影像资讯</a></li>
+        <li><a href="#voices">客户声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="展开或收起导航" aria-expanded="false">☰</button>
+      <a class="btn accent" href="#contact" style="padding:.5rem 1rem;font-size:.88rem">预约洽谈</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#f6c9a8">Tianma Media · Film &amp; Video</span>
+        <h1>天麻传媒影业视频：<span>用镜头讲述真实的力量</span></h1>
+        <p class="lead">从剧本打磨到成片交付，天麻传媒影业视频以电影级制作标准承接品牌宣传片、剧情短片、纪录片与商业短视频，让每一帧画面都服务于故事本身。</p>
+        <div class="hero-actions">
+          <a class="btn accent" href="#works">查看代表作品</a>
+          <a class="btn ghost" href="#services" style="color:#fff;border-color:#8fb6ca">了解制作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>11 年</strong><span>影像制作积累</span></div>
+          <div><strong>480+</strong><span>已交付视频项目</span></div>
+          <div><strong>26 项</strong><span>行业影像荣誉</span></div>
+        </div>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="天麻传媒影业视频拍摄现场的电影摄影机与灯光设备" width="900" height="675" loading="eager">
+        <figcaption class="tag">天麻传媒影业视频 · 片场纪实</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow">关于天麻传媒影业视频</span>
+        <h2>一支把“内容”放在第一位的影像团队</h2>
+        <p>天麻传媒影业视频成立于 2014 年，是一支由导演、编剧、摄影、剪辑与调色师组成的复合型影像团队。我们相信，好的视频不是素材的堆叠，而是从真实人物与真实场景中提炼出来的叙事。多年来，天麻传媒影业视频持续为消费品、文旅、科技与公益机构提供从策划到成片的完整服务。</p>
+        <p>在制作方法上，我们坚持前期调研先行：每一支片子开机之前，团队会先完成人物访谈、场景勘景与脚本分镜三轮打磨，确认叙事主线后再进入拍摄。这样的流程让天麻传媒影业视频的作品在预算可控的前提下，依然保有清晰的情绪与节奏。</p>
+        <ul class="facts">
+          <li>自有 4K 电影摄影机与灯光、收音设备，支持外景与棚拍双线作业</li>
+          <li>签约导演 9 位、长期合作摄影指导 12 位，覆盖剧情、纪实、商业多类型</li>
+          <li>后期团队具备剪辑、调色、混音、字幕包装一体化交付能力</li>
+          <li>项目制管理，关键节点周报同步，成片可提供多版本适配投放平台</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="天麻传媒影业视频团队在后期机房进行剪辑与调色工作" width="800" height="640" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="section" id="works" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作品案例</span>
+        <h2>天麻传媒影业视频近期出品</h2>
+        <p>以下为天麻传媒影业视频近年交付的部分影像项目，涵盖品牌宣传片、人物纪录片与系列短视频。可按类型筛选，快速找到与你的需求接近的参考。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部作品</button>
+        <button class="chip" data-filter="brand">品牌宣传片</button>
+        <button class="chip" data-filter="doc">人物纪录片</button>
+        <button class="chip" data-filter="short">系列短视频</button>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索作品名称或题材" aria-label="搜索作品">
+        </div>
+      </div>
+
+      <div class="grid g3" id="workGrid">
+        <article class="card" data-cat="brand" data-keyword="山野咖啡品牌宣传片">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=70" alt="山野咖啡品牌宣传片中的手冲咖啡与烘焙场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta"><span class="pill">品牌宣传片</span><span>2026.09</span></div>
+            <h3>《一杯的距离》山野咖啡品牌片</h3>
+            <p>以烘焙师一天的动线为叙事线索，用浅景深与自然光呈现咖啡从生豆到出杯的过程，全片 3 分 20 秒，同步输出 6 支竖屏切片。</p>
+              <div style="margin-top:auto;display:flex;gap:.55rem;flex-wrap:wrap">
+                <button class="like-btn" data-like>♡ 点赞 <b>128</b></button>
+                <button class="fav-btn" data-fav>☆ 收藏</button>
+              </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keyword="守桥人人物纪录片">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="守桥人人物纪录片中清晨桥面与巡护人员的长镜头" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta"><span class="pill">人物纪录片</span><span>2026.06</span></div>
+            <h3>《守桥人》12 分钟人物纪录短片</h3>
+            <p>跟拍桥梁巡检员三个月的日常，天麻传媒影业视频采用双机位同期声拍摄，保留大量环境音，呈现一份安静而有分量的职业样本。</p>
+              <div style="margin-top:auto;display:flex;gap:.55rem;flex-wrap:wrap">
+                <button class="like-btn" data-like>♡ 点赞 <b>203</b></button>
+                <button class="fav-btn" data-fav>☆ 收藏</button>
+              </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short" data-keyword="城市夜行系列短视频">
+          <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=70" alt="城市夜行系列短视频中的夜色街道与霓虹灯光" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta"><span class="pill">系列短视频</span><span>2026.04</span></div>
+            <h3>《城市夜行》8 集竖屏短片</h3>
+            <p>围绕夜班工作者展开的系列短片，单集 60 秒，采用手持跟拍与现场收音，上线后累计播放超过 1200 万次。</p>
+              <div style="margin-top:auto;display:flex;gap:.55rem;flex-wrap:wrap">
+                <button class="like-btn" data-like>♡ 点赞 <b>356</b></button>
+                <button class="fav-btn" data-fav>☆ 收藏</button>
+              </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-keyword="山海文旅目的地宣传片">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="山海文旅目的地宣传片中的海岸线与远山景色" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta"><span class="pill">品牌宣传片</span><span>2026.02</span></div>
+            <h3>《向海而行》文旅目的地形象片</h3>
+            <p>天麻传媒影业视频历时 14 天跨三地取景，使用航拍与稳定器长镜头串联海岸线，完成 4K 主片与海外版英文字幕版本。</p>
+              <div style="margin-top:auto;display:flex;gap:.55rem;flex-wrap:wrap">
+                <button class="like-btn" data-like>♡ 点赞 <b>187</b></button>
+                <button class="fav-btn" data-fav>☆ 收藏</button>
+              </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keyword="手艺人纪录片">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=70" alt="手艺人纪录片中木作工坊里打磨木料的双手" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta"><span class="pill">人物纪录片</span><span>2025.11</span></div>
+            <h3>《手上的时间》手艺人纪录长片</h3>
+            <p>记录三位不同城市手艺人的工作与生活，天麻传媒影业视频以四季为结构完成拍摄，全片 28 分钟，入围两项独立影像展映。</p>
+              <div style="margin-top:auto;display:flex;gap:.55rem;flex-wrap:wrap">
+                <button class="like-btn" data-like>♡ 点赞 <b>274</b></button>
+                <button class="fav-btn" data-fav>☆ 收藏</button>
+              </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short" data-keyword="科技产品短视频">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="科技产品短视频中的电路板与产品细节特写" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta"><span class="pill">系列短视频</span><span>2025.08</span></div>
+            <h3>《拆解一分钟》科技产品短视频</h3>
+            <p>以棚拍微距与动画图解结合，为科技客户完成 12 支产品功能短片，单支时长 45 秒，适配电商与信息流多平台投放。</p>
+              <div style="margin-top:auto;display:flex;gap:.55rem;flex-wrap:wrap">
+                <button class="like-btn" data-like>♡ 点赞 <b>96</b></button>
+                <button class="fav-btn" data-fav>☆ 收藏</button>
+              </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，试试更换关键词或切换类型。</p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">制作服务</span>
+        <h2>天麻传媒影业视频能提供什么</h2>
+        <p>从单支品牌片到全年内容代运营，天麻传媒影业视频以模块化方式组合服务，既可以整包承接，也可以按需介入某一制作环节。</p>
+      </div>
+      <div class="grid g3">
+        <div class="service">
+          <div class="num">01</div>
+          <h3>品牌宣传片制作</h3>
+          <p>前期调研、脚本撰写、分镜设计、拍摄执行与后期交付一体化。适合企业形象片、产品发布片与年度品牌片，支持中英双语版本输出。</p>
+        </div>
+        <div class="service">
+          <div class="num">02</div>
+          <h3>人物与纪实纪录片</h3>
+          <p>以真实人物为核心的纪录影像，天麻传媒影业视频擅长长周期跟拍与同期声处理，适合机构人物志、公益项目与城市记忆题材。</p>
+        </div>
+        <div class="service">
+          <div class="num">03</div>
+          <h3>商业短视频出品</h3>
+          <p>竖屏剧情、产品种草、信息流切片与人物访谈等短内容，提供批量脚本与稳定拍摄排期，帮助品牌保持内容更新节奏。</p>
+        </div>
+        <div class="service">
+          <div class="num">04</div>
+          <h3>后期与调色包装</h3>
+          <p>剪辑、达芬奇调色、混音与字幕包装，可承接外部素材的精剪项目。天麻传媒影业视频后期团队支持多版本适配与规格转换。</p>
+        </div>
+        <div class="service">
+          <div class="num">05</div>
+          <h3>活动与现场影像</h3>
+          <p>发布会、论坛、展会的多机位记录与当日快剪，含现场导播与素材备份方案，适合需要快速传播的线下活动。</p>
+        </div>
+        <div class="service">
+          <div class="num">06</div>
+          <h3>内容策划与代运营</h3>
+          <p>围绕账号定位进行选题规划、拍摄排期与数据复盘，天麻传媒影业视频提供以季度为单位的短视频内容陪伴式服务。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影像资讯</span>
+        <h2>天麻传媒影业视频动态</h2>
+        <p>片场进度、行业观察与团队手记，记录天麻传媒影业视频在制作一线的最新消息。</p>
+      </div>
+      <div style="display:grid;gap:1rem">
+        <article class="news-item">
+          <div class="news-date"><strong>03</strong><span>2026.12</span></div>
+          <div>
+            <h3>天麻传媒影业视频完成年度城市纪录系列拍摄</h3>
+            <p>该系列共 6 集，覆盖清晨市场、深夜公交与雨天街区三类场景，天麻传媒影业视频首次在同一项目中同时启用电影机与轻量手持设备，兼顾画面质感与拍摄灵活性，预计 2027 年初上线。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>21</strong><span>2026.10</span></div>
+          <div>
+            <h3>后期机房升级：新增调色与混音独立工位</h3>
+            <p>为缩短交付周期，天麻传媒影业视频将后期流程拆分为剪辑、调色、混音三条并行工位，单支三分钟宣传片的后期周期由 12 天压缩至 8 天，客户可在节点上远程审片。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>08</strong><span>2026.08</span></div>
+          <div>
+            <h3>团队手记：一支人物纪录片的前期调研怎么做</h3>
+            <p>天麻传媒影业视频导演组在开机前完成 11 次人物访谈与 3 轮勘景，把脚本从最初的四条线索收敛为一条完整主线，最终成片时长控制在 15 分钟以内。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>17</strong><span>2026.05</span></div>
+          <div>
+            <h3>天麻传媒影业视频开放小体量创作扶持计划</h3>
+            <p>面向独立创作者与小型文化机构，提供设备支持与后期指导名额，帮助有真实表达意愿的项目完成第一支成片，首批名额面向纪实与人文题材。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section class="section" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">客户声音</span>
+        <h2>与天麻传媒影业视频合作之后</h2>
+        <p>来自品牌方、机构与创作者的真实反馈，帮助我们不断校准制作标准。</p>
+      </div>
+      <div class="grid g3">
+        <div class="voice">
+          <q>从提案到成片只用了六周，中间两次脚本调整都被完整消化。天麻传媒影业视频最难得的是愿意在前期多花时间聊清楚我们到底想表达什么。</q>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="品牌市场负责人林女士的头像" loading="lazy" width="44" height="44">
+            <div><b>林女士</b><small>消费品牌 · 市场负责人</small></div>
+          </div>
+        </div>
+        <div class="voice">
+          <q>纪录片拍摄条件很艰苦，团队每天比我们到得早、走得晚。成片里那些安静的镜头，是我最满意的部分，天麻传媒影业视频懂得克制。</q>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="文化机构项目主管周先生头像" loading="lazy" width="44" height="44">
+            <div><b>周先生</b><small>文化机构 · 项目主管</small></div>
+          </div>
+        </div>
+        <div class="voice">
+          <q>短视频需要高频产出，天麻传媒影业视频把脚本模板和拍摄排期都梳理得很清楚，我们的账号更新终于稳定下来，数据也比之前好看。</q>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=120&q=70" alt="科技公司内容运营陈先生头像" loading="lazy" width="44" height="44">
+            <div><b>陈先生</b><small>科技公司 · 内容运营</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap" style="max-width:880px">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于天麻传媒影业视频合作</h2>
+        <p>以下是客户在与天麻传媒影业视频沟通时最常问到的问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">天麻传媒影业视频的常规制作周期是多久？<span class="arr">⌄</span></button>
+          <div class="faq-a"><p>三分钟以内的品牌宣传片，从确认脚本到交付成片通常需要 5 至 7 周；人物纪录片因涉及跟拍，周期视题材而定，常见为 2 至 4 个月。短视频系列按月产出，首月包含策划与模板搭建期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">你们可以只承接拍摄或只做后期吗？<span class="arr">⌄</span></button>
+          <div class="faq-a"><p>可以。天麻传媒影业视频支持分段合作，例如客户已有脚本只做拍摄执行，或客户提供素材仅委托剪辑与调色。分段合作会在前期确认交付规格与素材标准，避免返工。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">外地或跨城市拍摄如何安排？<span class="arr">⌄</span></button>
+          <div class="faq-a"><p>团队具备跨城作业经验，会提前完成勘景与器材运输方案，并按项目规模配置随组人员。差旅与设备运输费用在报价单中单独列项，透明可核。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片版权和素材归属怎么约定？<span class="arr">⌄</span></button>
+          <div class="faq-a"><p>成片的使用权按合同约定交付，原始素材归属与使用范围会在协议中明确。天麻传媒影业视频仅在获得书面授权的情况下，将作品用于团队作品集展示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能否提供多平台适配版本？<span class="arr">⌄</span></button>
+          <div class="faq-a"><p>可以。交付时可按需输出横屏主片、竖屏切片与方版素材，并附带字幕文件与封面图。多版本适配通常包含在后期打包服务中，具体规格在项目启动时确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="color:#f6c9a8">合作联系</span>
+          <h2>让下一支片子，从一次对话开始</h2>
+          <p>告诉我们你的项目类型、期望时长与大致排期，天麻传媒影业视频会在两个工作日内给出初步方向与制作建议。</p>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+            <a class="btn accent" href="mailto:hello@tianma-media.example">发送项目需求</a>
+            <button class="btn ghost" id="copyLink" style="color:#fff;border-color:#8fb6ca">复制本页链接</button>
+          </div>
+        </div>
+        <div style="border-left:1px solid rgba(255,255,255,.22);padding-left:1.4rem">
+          <p style="margin-bottom:.4rem;color:#fff;font-weight:700">商务咨询</p>
+          <p style="margin-bottom:.3rem">电话：400-800-2026</p>
+          <p style="margin-bottom:.3rem">邮箱：hello@tianma-media.example</p>
+          <p style="margin-bottom:0">工作时间：周一至周五 10:00–19:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="mark">天麻</span><span style="color:#fff">天麻传媒影业视频</span></div>
+        <p>天麻传媒影业视频，专注影视内容制作与短视频出品，用专业影像记录真实人物与真实故事。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#services">制作服务</a></li>
+          <li><a href="#news">影像资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>业务方向</h4>
+        <ul>
+          <li>品牌宣传片</li>
+          <li>人物纪录片</li>
+          <li>商业短视频</li>
+          <li>后期与调色</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>电话：400-800-2026</li>
+          <li>邮箱：hello@tianma-media.example</li>
+          <li><a href="#contact">预约项目洽谈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 天麻传媒影业视频 · 保留所有权利</span>
+      <span>天麻传媒影业视频 | 影视制作 · 短视频出品</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 作品筛选 + 搜索 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var searchInput = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + (card.dataset.keyword || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      var on = btn.classList.toggle('on');
+      numEl.textContent = on ? n + 1 : n - 1;
+      btn.firstChild.textContent = on ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(on ? '感谢点赞，已记录你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，稍后可在作品集查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      showToast('链接已复制，欢迎分享给需要影像制作的朋友');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){
+        fallbackCopy(url, done);
+      });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('nav.main a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
