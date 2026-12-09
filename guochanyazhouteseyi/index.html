@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国产亚洲特色在线观看 | 城市影像与生活观察频道</title>
+<meta name="description" content="国产亚洲特色在线观看频道以城市影像与生活观察为核心，用镜头记录真实场景与日常细节，呈现有温度、有质感的国产亚洲特色影像内容。">
+<meta name="keywords" content="国产亚洲特色,在线观看,城市影像,生活观察,影像频道">
+<meta property="og:title" content="国产亚洲特色在线观看 - 城市影像与生活观察">
+<meta property="og:type" content="website">
+<meta property="og:description" content="以城市影像与生活观察为核心，呈现真实、有质感的国产亚洲特色影像内容。">
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-dark:#0a4a48;
+  --brand-soft:#d9f0ee;
+  --accent:#e07b39;
+  --accent-soft:#fbe6d6;
+  --ink:#1c2b2b;
+  --ink-soft:#4a5c5c;
+  --line:#cfe0df;
+  --bg:#f4faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,111,108,.10);
+  --maxw:1140px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.5rem 1rem;z-index:100}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,250,249,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1.1rem;max-width:var(--maxw);margin:0 auto}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.1rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo .dot{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.logo small{display:block;font-weight:500;font-size:.7rem;color:var(--ink-soft);letter-spacing:.12em}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer}
+nav ul{display:flex;list-style:none;gap:.25rem;align-items:center;flex-wrap:wrap}
+nav a{display:block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);transition:background .2s,color .2s}
+nav a:hover,nav a:focus{background:var(--brand-soft);color:var(--brand-dark)}
+nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+@media (max-width:820px){
+  .nav-toggle{display:inline-block}
+  nav{width:100%;display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;align-items:stretch;padding:.4rem 0 0;gap:.15rem}
+  nav a{padding:.7rem .9rem}
+  .nav-wrap{flex-wrap:wrap}
+}
+
+/* hero */
+.hero{padding:3rem 0 2.4rem;background:
+  radial-gradient(900px 380px at 82% -10%,var(--brand-soft),transparent 70%),
+  radial-gradient(700px 320px at 0% 110%,var(--accent-soft),transparent 70%);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.28;color:var(--brand-dark);letter-spacing:.01em}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{margin-top:1rem;color:var(--ink-soft);font-size:1.02rem;max-width:34em}
+.hero-actions{margin-top:1.5rem;display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);transform:translateY(-2px);color:#fff}
+.btn-ghost{border-color:var(--brand);color:var(--brand-dark);background:transparent}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-soft);color:var(--brand-dark)}
+.hero-figure{border-radius:calc(var(--radius) + 6px);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:var(--card)}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-soft);padding:.6rem .9rem;border-top:1px solid var(--line)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 1.8rem}
+}
+
+/* section base */
+section.block{padding:3rem 0}
+.section-head{max-width:44rem;margin-bottom:1.9rem}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.5rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-dark);line-height:1.35}
+.section-head p{margin-top:.7rem;color:var(--ink-soft);font-size:.97rem}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;color:var(--brand-dark);line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.tag{display:inline-block;font-size:.72rem;padding:.15rem .6rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-dark);font-weight:600}
+.card-meta{font-size:.78rem;color:var(--ink-soft);display:flex;gap:.9rem;flex-wrap:wrap}
+
+@media (max-width:900px){ .grid-3{grid-template-columns:repeat(2,1fr)} }
+@media (max-width:600px){
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  section.block{padding:2.2rem 0}
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.chip{border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:all .2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-row input[type="search"]{
+  flex:1;min-width:12rem;padding:.6rem .9rem;border:1.5px solid var(--line);border-radius:10px;font-size:.93rem;background:#fff;color:var(--ink);
+}
+.search-row input[type="search"]:focus{border-color:var(--brand)}
+.empty-tip{display:none;color:var(--accent);font-size:.9rem;margin:.6rem 0}
+.empty-tip.show{display:block}
+
+/* feature list */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.feature{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:10px;padding:1rem 1.2rem}
+.feature h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.35rem}
+.feature p{font-size:.9rem;color:var(--ink-soft)}
+@media (max-width:700px){ .feature-list{grid-template-columns:1fr} }
+
+/* article */
+.article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.article h2{color:var(--brand-dark);font-size:clamp(1.3rem,2.4vw,1.7rem);margin-bottom:.9rem}
+.article h3{color:var(--brand);font-size:1.08rem;margin:1.4rem 0 .5rem}
+.article p{color:var(--ink-soft);margin-bottom:.85rem;font-size:.96rem}
+.article figure{margin:1.2rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.article figcaption{font-size:.8rem;color:var(--ink-soft);padding:.5rem .8rem;background:var(--bg)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:10px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q::after{content:"＋";color:var(--accent);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{padding-bottom:1rem;font-size:.92rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:22rem}
+
+/* actions */
+.action-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.pill{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1.1rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;display:inline-flex;align-items:center;gap:.4rem}
+.pill:hover{border-color:var(--brand);color:var(--brand-dark)}
+.pill[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#8a4516}
+
+/* newsletter */
+.newsletter{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#eafaf8;border-radius:calc(var(--radius) + 4px);padding:2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+.newsletter h2{color:#fff;font-size:clamp(1.2rem,2.3vw,1.6rem);margin-bottom:.5rem}
+.newsletter p{font-size:.92rem;color:#cdeceb}
+.newsletter form{display:flex;gap:.5rem;flex-wrap:wrap}
+.newsletter input{flex:1;min-width:10rem;padding:.65rem .9rem;border-radius:9px;border:0;font-size:.92rem}
+.newsletter .btn-primary{background:var(--accent);color:#fff}
+.newsletter .btn-primary:hover{background:#c66526}
+.form-msg{font-size:.85rem;color:#ffe0c7;margin-top:.5rem;min-height:1.2em}
+@media (max-width:820px){ .newsletter{grid-template-columns:1fr;padding:1.5rem} }
+
+/* footer */
+.site-footer{background:#0d2f2e;color:#b9d8d6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p,.site-footer li{font-size:.86rem;line-height:1.9}
+.site-footer ul{list-style:none}
+.site-footer a{color:#b9d8d6}
+.site-footer a:hover,.site-footer a:focus{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.78rem;color:#8fb7b5;display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+@media (max-width:760px){ .footer-grid{grid-template-columns:1fr} }
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(12,40,39,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:300}
+.modal.show{display:flex}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:32rem;width:100%;padding:1.6rem;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.modal-box h3{color:var(--brand-dark);margin-bottom:.6rem}
+.modal-box p{font-size:.92rem;color:var(--ink-soft)}
+.modal-close{position:absolute;top:.7rem;right:.9rem;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);line-height:1}
+#toTop{position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:150}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="城市影像观察站首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>城市影像观察站<small>URBAN IMAGE JOURNAL</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#topics">影像专题</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#story">幕后故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联络我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>国产亚洲特色一级毛视频在线看<span> · 城市影像与生活观察频道</span></h1>
+        <p class="lead">我们把镜头对准街巷、码头、菜市场与深夜的小店，用真实画面记录国产亚洲特色的日常肌理。这里不谈夸张叙事，只做一件事：让每一次国产亚洲特色一级毛视频在线观看，都能看到有温度、有细节、有出处的生活现场。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">进入影像专题</a>
+          <a class="btn btn-ghost" href="#guide">了解观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>186</strong><span>部城市影像作品</span></div>
+          <div><strong>27</strong><span>座城市实地拍摄</span></div>
+          <div><strong>4.8</strong><span>观众综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=80" alt="夜色中的城市街巷光影，国产亚洲特色影像常用取景地" loading="eager" width="900" height="600">
+        <figcaption>取景于江南老城区的夜间街巷，国产亚洲特色影像中的城市光影片段。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section class="block" id="topics">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Topics · 影像专题</span>
+        <h2>国产亚洲特色题材的六个观察切面</h2>
+        <p>我们按地域、时间与人群把影像素材整理成专题。每个专题都围绕真实拍摄环境展开，方便你在国产亚洲特色一级毛视频在线看的过程中，快速找到与自身体验相近的内容。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="topicSearch" placeholder="搜索专题关键词，例如：夜市、码头、手艺" aria-label="搜索影像专题">
+        <button class="btn btn-ghost" id="searchBtn" type="button">搜索</button>
+        <button class="btn btn-ghost" id="resetBtn" type="button">重置</button>
+      </div>
+      <div class="filter-bar" aria-label="专题标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="城市">城市</button>
+        <button class="chip" data-tag="手艺">手艺</button>
+        <button class="chip" data-tag="夜生活">夜生活</button>
+        <button class="chip" data-tag="自然">自然</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的专题，换个关键词或点击「重置」试试。</p>
+
+      <div class="grid-3" id="topicGrid">
+        <article class="card" data-tags="城市">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=80" alt="城市天际线与高架桥，国产亚洲特色城市影像专题配图" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">城市</span>
+            <h3>城市天际线：从清晨六点到午夜</h3>
+            <p>以一座城市的一天为时间轴，记录上班人流、午后树影与深夜灯火，呈现国产亚洲特色影像里最常见的城市节奏。</p>
+            <div class="card-meta"><span>12 部作品</span><span>取景 5 城</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="手艺">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=80" alt="手工艺人在工作台前打磨器物，国产亚洲特色手艺人纪录影像" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">手艺</span>
+            <h3>手艺人的工作台：一件器物的时间</h3>
+            <p>从选料到成型，用近景镜头呈现竹编、陶作与木工，解释国产亚洲特色手艺影像为何值得慢慢看。</p>
+            <div class="card-meta"><span>9 部作品</span><span>取景 4 地</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="夜生活 城市">
+          <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=700&q=80" alt="夜晚城市街边小吃摊灯光，国产亚洲特色夜市影像" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">夜生活</span>
+            <h3>夜市的灯：摊位背后的生活账本</h3>
+            <p>跟随三个摊主的一周，记录备货、开摊与收摊，让国产亚洲特色一级毛视频在线看的夜间题材更贴近真实生活。</p>
+            <div class="card-meta"><span>15 部作品</span><span>取景 6 城</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="自然 城市">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=80" alt="城市边缘的江岸与湿地，国产亚洲特色自然影像" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">自然</span>
+            <h3>江岸线：城市与水的交界处</h3>
+            <p>记录潮汐、渔船与沿岸绿化带，用长镜头呈现城市边缘的自然景观，补充国产亚洲特色影像中的自然维度。</p>
+            <div class="card-meta"><span>11 部作品</span><span>取景 3 地</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="城市 手艺">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=80" alt="老街店铺与行人，国产亚洲特色街巷人文影像" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">城市</span>
+            <h3>老街店招：一块招牌的三十年</h3>
+            <p>走访老字号店铺，记录店招、柜台与常客，说清国产亚洲特色影像为何偏爱街巷里的细节。</p>
+            <div class="card-meta"><span>8 部作品</span><span>取景 4 城</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="手艺 自然">
+          <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=700&q=80" alt="山间茶园与采茶人，国产亚洲特色田园影像" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">自然</span>
+            <h3>山间茶园：从采摘到烘焙</h3>
+            <p>跟随采茶人的一天，记录天气、手势与火候，让国产亚洲特色一级毛视频在线看的田园题材更有说服力。</p>
+            <div class="card-meta"><span>10 部作品</span><span>取景 3 地</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="block" id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Guide · 观看指南</span>
+        <h2>怎样在线观看国产亚洲特色影像更高效</h2>
+        <p>影像内容按专题与时长分层组织，配合清晰的画质与字幕说明，减少选择成本。以下四条经验来自长期整理与观众反馈。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <h3>先看专题介绍，再选作品</h3>
+          <p>每个专题页都有一段说明，写清拍摄时间、地点与主题。先读介绍，再决定点开哪部作品，能明显提升国产亚洲特色一级毛视频在线看的体验。</p>
+        </div>
+        <div class="feature">
+          <h3>按画质与时长筛选</h3>
+          <p>短视频适合碎片时间，长片适合完整了解一个场景。筛选标签会标明画质与时长，避免在加载进度上浪费时间。</p>
+        </div>
+        <div class="feature">
+          <h3>关注字幕与音轨说明</h3>
+          <p>纪录类影像常含方言与环境声。页面在作品信息中标注字幕语言与音轨类型，方便按需选择。</p>
+        </div>
+        <div class="feature">
+          <h3>收藏喜欢的片段</h3>
+          <p>遇到值得反复观看的画面，可直接收藏。收藏记录保存在本地，方便下次继续在国产亚洲特色专题中浏览。</p>
+        </div>
+      </div>
+      <div class="action-row">
+        <button class="pill" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♡</span> 喜欢指南 <span id="likeCount">823</span></button>
+        <button class="pill" id="favBtn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏本页</button>
+        <button class="pill" id="copyBtn">复制页面链接</button>
+        <button class="pill" id="shareBtn">分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="block" id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Story · 幕后故事</span>
+        <h2>一组镜头背后的四件事</h2>
+        <p>从勘景到剪辑，国产亚洲特色影像的完成度往往取决于准备工作是否扎实。下面记录一次连续三十天的城市跟拍。</p>
+      </div>
+      <article class="article">
+        <h2>三十天跟拍：把生活现场留在画面里</h2>
+        <p>这次拍摄从一座老城的清晨市场开始。团队每天在同一个路口架机，记录人流、光线与天气的变化。第一周的画面平淡，但第十天之后，摊位位置、行人路线与店铺开关门的节奏逐渐形成规律，画面才开始有层次。对国产亚洲特色题材来说，耐心等待往往比技巧更重要。</p>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80" alt="纪录片拍摄现场的手持设备与街景，国产亚洲特色影像幕后" loading="lazy" width="900" height="520">
+          <figcaption>跟拍期间使用的便携设备，适合在狭窄街巷中保持灵活。</figcaption>
+        </figure>
+        <h3>勘景：先走三遍再决定机位</h3>
+        <p>第一遍只看路线，第二遍记录光线，第三遍确认声音环境。菜市场早晨嘈杂，但午后相对安静；老街下午逆光明显，却能把店招的轮廓勾出来。这些细节决定了一部作品能否在国产亚洲特色一级毛视频在线看的列表里被记住。</p>
+        <h3>拍摄：少干扰，多等待</h3>
+        <p>我们尽量不使用补光与大设备，以免打断自然状态。拍摄者与被拍摄者保持距离，很多段落是长时间固定机位完成的。这种处理让国产亚洲特色影像中的动作与表情更接近日常。</p>
+        <h3>剪辑：删掉解释，留下现场</h3>
+        <p>剪辑阶段删去大量旁白，仅保留必要的时间地点说明。观众通过环境声与人物动作理解场景，而不是依赖解说。这也是频道坚持的内容判断。</p>
+        <h3>回访：影片完成之后</h3>
+        <p>作品上线后我们会回访拍摄地，确认部分场景是否仍然存在。老店搬迁、摊位更换都是常事，这些变化会补充进专题说明，让国产亚洲特色影像保持与现实同步。</p>
+        <div class="action-row">
+          <button class="pill" id="commentToggle" aria-expanded="false">展开 3 条读者评论</button>
+        </div>
+        <div id="commentBox" style="display:none;margin-top:1rem;border-top:1px dashed var(--line);padding-top:1rem">
+          <p><strong>阿岚：</strong>看完更想去实地走走，尤其是清晨那一段。</p>
+          <p><strong>老周：</strong>固定机位的耐心，是这类影像最难得的地方。</p>
+          <p><strong>小桉：</strong>希望能多更新一些江岸线题材，画质很舒服。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ · 常见问题</span>
+        <h2>关于国产亚洲特色影像的常见疑问</h2>
+        <p>以下回答整理自观众留言与频道说明，点击问题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国产亚洲特色影像主要包括哪些题材？</button>
+          <div class="faq-a"><p>目前以城市生活、手艺纪录、夜间场景与自然景观四类为主，每类再按城市与时间细分。所有作品都标注拍摄地点与时长，方便在国产亚洲特色一级毛视频在线看时按兴趣选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看需要注册账号吗？</button>
+          <div class="faq-a"><p>基础浏览无需注册。收藏与点赞记录保存在浏览器本地，不涉及个人身份信息，也不会上传到服务器。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影片的画质与字幕情况如何？</button>
+          <div class="faq-a"><p>作品信息中会标注清晰度与字幕语言。部分方言段落提供简体中文字幕，环境声保留原始音轨，可在播放前查看说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何反馈内容问题或投稿？</button>
+          <div class="faq-a"><p>可通过页面底部的联络方式提交说明。涉及画面、字幕或版权的问题，我们会在三个工作日内回复处理。</p></div>
+        </div>
+      </div>
+      <div class="action-row">
+        <button class="pill" id="reportBtn">提交内容反馈</button>
+        <button class="pill" id="authorBtn">查看编辑说明</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="block" id="contact">
+    <div class="container">
+      <div class="newsletter">
+        <div>
+          <h2>订阅每周影像简报</h2>
+          <p>每周一封，包含新上线专题、拍摄地点说明与国产亚洲特色影像的内容更新。不发送无关推广，可随时退订。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label for="subEmail" class="sr-only" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input type="email" id="subEmail" placeholder="your@email.com" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>城市影像观察站</h3>
+        <p>以国产亚洲特色影像为核心，记录城市生活、手艺与自然场景。频道内容以实地拍摄与公开说明为基础，坚持画面清晰、信息完整、观看顺畅。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#topics">影像专题</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#story">幕后故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联络与说明</h3>
+        <ul>
+          <li>邮箱：contact@urbanimage.example</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li><a href="#contact">订阅影像简报</a></li>
+          <li><a href="#faq">内容反馈入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 城市影像观察站 · 国产亚洲特色影像整理</span>
+      <span>页面内容为影像观察与观看说明，图片来自公开图库。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 821){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var modal = document.getElementById('infoModal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 专题标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var searchInput = document.getElementById('topicSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) > -1;
+      var qOk = q === '' || text.indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选专题');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+  document.getElementById('resetBtn').addEventListener('click', function(){
+    searchInput.value = '';
+    currentTag = 'all';
+    chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-tag') === 'all'); });
+    applyFilter();
+    showToast('筛选已重置');
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 823;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.firstChild.textContent = faved ? '★ ' : '☆ ';
+    showToast(faved ? '已收藏本页，可在本地查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href }).catch(function(){});
+    } else {
+      showToast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentBox = document.getElementById('commentBox');
+  commentToggle.addEventListener('click', function(){
+    var expanded = commentToggle.getAttribute('aria-expanded') === 'true';
+    commentToggle.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    commentBox.style.display = expanded ? 'none' : 'block';
+    commentToggle.textContent = expanded ? '展开 3 条读者评论' : '收起读者评论';
+  });
+
+  /* 反馈 & 编辑说明弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容反馈', '请将问题画面与简短说明发送至 contact@urbanimage.example，涉及字幕与画质的问题会在三个工作日内回复。');
+  });
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('编辑说明', '本页内容由城市影像观察站编辑组整理，资料来自实地拍摄记录与公开图库。影像说明以拍摄时间与地点为准，如有变动会更新专题页面。');
+  });
+
+  /* 订阅表单前端反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，简报将发送至 ' + val + '。';
+    subEmail.value = '';
+    showToast('订阅已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "城市影像观察站",
+  "url": "https://urbanimage.example/",
+  "description": "以国产亚洲特色影像为核心，记录城市生活、手艺与自然场景的在线影像频道。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "城市影像观察站",
+    "email": "contact@urbanimage.example"
+  }
+}
+</script>
+</body>
+  </html>
